@@ -43,3 +43,18 @@
 **MoSCoW**: Must Have
 
 ---
+
+## Filter Inactive Employee Search
+
+**Who**: Hiring Manager
+
+**What**:
+> I would like to be able to filter out inactive employees when performing searches.
+
+**Difficulty**: 2.5/5
+
+**Time**: 2 credits
+
+**MoSCoW**: Should Have
+
+---
