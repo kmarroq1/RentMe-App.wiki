@@ -1,22 +1,16 @@
-# User Stories
+# Encrypt Passwords
 
----
+**Who**: CISO
 
-### Who
-CISO
-
-### What
+**What**:
 > I require that all passwords be encrypted before being stored in the database.
 > Plain-text passwords are a liability to the business and our employees.
 
-### Difficulty
-2.5/5
+**Difficulty**: 2.5/5
 
-### Time
-2 credits
+**Time**: 2 credits
 
-### MoSCoW
-Must Have
+**MoSCoW**: Must Have
 
 ---
 
