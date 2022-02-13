@@ -16,7 +16,7 @@
 
 # Disable Ex-Employee Accounts
 
-**Who**:Hiring Manager
+**Who**: Hiring Manager
 
 **What**:
 > I need to be able to disable employee accounts of those who no longer work with us. Disgruntled ex-employees may sabotage our system if they are still able to login.
