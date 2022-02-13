@@ -28,3 +28,18 @@
 **MoSCow**: Must Have
 
 ---
+
+## Add/Remove Items from Cart
+
+**Who**: Employee
+
+**What**:
+> I would like to be able to add and remove products from a Customer’s cart. It’s not uncommon for a Customer to change their mind, so being able to remove a product from the cart is a must.
+
+**Difficulty**: 2/5
+
+**Time**: 2 credits
+
+**MoSCoW**: Must Have
+
+---
