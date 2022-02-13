@@ -1,4 +1,4 @@
-# Encrypt Passwords
+## Encrypt Passwords
 
 **Who**: CISO
 
@@ -14,7 +14,7 @@
 
 ---
 
-# Disable Ex-Employee Accounts
+## Disable Ex-Employee Accounts
 
 **Who**: Hiring Manager
 
