@@ -1,1 +1,1 @@
-![EERD](https://drive.google.com/file/d/1IZ5V5jFqk98rUZHbDnnJw869noQDLc_k/preview "EERD")
+![RentMe - ERD](https://user-images.githubusercontent.com/80364553/153770274-8ef8818b-bf7e-4d61-9c10-a178bbe67c7e.png)
