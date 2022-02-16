@@ -58,3 +58,47 @@
 **MoSCoW**: Should Have
 
 ---
+
+## Run Reports
+**Who**: Performance Manager
+
+**What**:
+> I need a way to run reports which display statistics regarding our products. Knowing what sells to whom aids me in knowing which products to promote and when.
+
+**Difficulty**: 2/5
+
+**Time** 2 credits
+
+**MoSCoW**: Must Have
+
+---
+
+## Up-to-Date Furniture Information
+
+**Who**: Product Specialist (Salesperson)
+
+**What**:
+> I would like the interface to display up-to-date information regarding our inventory. There are few things more frustrating to a Customer than completing a lengthy transaction just to find out some of the furniture they “rented” is unavailable.
+
+**Difficulty**: 2/5
+
+**Time**: 2.5 credits
+
+**MoSCoW**: Must Have
+
+---
+
+## Register All Customers as Members
+
+**Who**: General Manager
+
+**What**:
+> All Customers must be registered in our system as Members before we can rent furniture to them. Up-to-date information about the customer (name, address, etc) will allow us to properly charge the customer for their rented furniture.
+
+**Difficulty**: 1.5/5
+
+**Time**: 2 credits
+
+**MoSCoW**: Must Have
+
+---
