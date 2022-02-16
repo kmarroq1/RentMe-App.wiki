@@ -207,3 +207,18 @@
 **MoSCoW**: Must Have
 
 ---
+
+## Store Furniture Details & Allow Pick from Options
+
+**Who**: Inventory Manager
+
+**What**:
+> The system needs to store details about our furniture (style, color, etc.). I also would like to be able to store a list of furniture types and styles that I can reuse when checking in a new piece of furniture.
+
+**Difficulty**: 1.5/5
+
+**Time** 1.5 credits
+
+**MoSCoW**: Must Have
+
+---
