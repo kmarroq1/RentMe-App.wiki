@@ -147,3 +147,33 @@
 **MoSCoW**: Should Have
 
 ---
+
+## Employee Portal Admin Access
+
+**Who**: Training Manager
+
+**What**:
+> I would like to have the option to view the regular Employee portal when I sign into my account. When training new Employees, being able to show them the screens they will be viewing will help in their learning experience.
+
+**Difficulty**: 2/5
+
+**Time**: 2 credits
+
+**MoSCoW**: Could Have
+
+---
+
+## Refund Customer on Early Return
+
+**Who**: General Manager
+
+**What**:
+> In order to honor our Early-Return Refund Policy, I require that the system updates the amount due from the customer if they return items sooner than their return date (It also needs to appropriately charge late fees when furniture is overdue).
+
+**Difficulty**: 2/5
+
+**Time**: 2.5 credits
+
+**MoSCoW**: Must Have
+
+---
