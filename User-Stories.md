@@ -102,3 +102,48 @@
 **MoSCoW**: Must Have
 
 ---
+
+## Search Furniture
+
+**Who**: Product Specialist
+
+**What**:
+> I would like a way to search the furniture for specific styles, colors, and types as well as by ID. Customers generally only have a ball-park idea of what they want and need, and being able to narrow down our large inventory will help me assist them better.
+
+**Difficulty**: 1/5
+
+**Time**: 2 credits
+
+**MoSCoW**: Must Have
+
+---
+
+## Search & Edit Employee Info
+
+**Who**: Hiring Manager
+
+**What**:
+> I need to be able to search through all Employees and update them. If an Employee moves, gets married, or has another life-changing event, their profile may need to be updated.
+
+**Difficulty**: 1.5/5
+
+**Time**: 2.5 credits
+
+**MoSCoW**: Must Have
+
+---
+
+## Update Furniture Info
+
+**Who**: Inventory Manager
+
+**What**:
+> I need to be able to update information regarding our furniture. For example, after counting inventory, it may be necessary to update quantities due to previous counting errors.
+
+**Difficulty**: 1.5/5
+
+**Time**: 2.5 credits
+
+**MoSCoW**: Should Have
+
+---
