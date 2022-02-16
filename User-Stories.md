@@ -177,3 +177,33 @@
 **MoSCoW**: Must Have
 
 ---
+
+## Store Employee Addresses
+
+**Who**: Payroll Officer
+
+**What**
+> The database must store the addresses of our employees so I can send them their paychecks.
+
+**Difficulty**: 1/5
+
+**Time**: 1 credit
+
+**MoSCoW**: Must Have
+
+---
+
+## Store Member Addresses & Phone Numbers
+
+**Who**: Manager in charge of planning truck routes
+
+**What**:
+> The addresses of the Members who rent from us must be stored in the database so we can deliver the furniture to them. Also, in case there is an issue, I need a good phone number for that Member so I can contact them.
+
+**Difficulty**: 1/5
+
+**Time**: 1 credit
+
+**MoSCoW**: Must Have
+
+---
