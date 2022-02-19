@@ -1,6 +1,6 @@
 ## Encrypt Passwords
 
-**Who**: CISO
+**Who**: Chief Information Security Officer
 
 **What**:
 > I require that all passwords be encrypted before being stored in the database.
