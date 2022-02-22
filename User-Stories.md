@@ -90,53 +90,6 @@
 
 ---
 
-## Employee User Stories
-
-### Add/Remove Items from Cart
-
-**Who**: Employee
-
-**What**:
-> I would like to be able to add and remove products from a Customer’s cart. It’s not uncommon for a Customer to change their mind, so being able to remove a product from the cart is a must.
-
-**Difficulty**: 2/5
-
-**Time**: 2 credits
-
-**MoSCoW**: Must Have
-
----
-
-### Up-to-Date Furniture Information
-
-**Who**: Product Specialist (Employee)
-
-**What**:
-> I would like the interface to display up-to-date information regarding our inventory. There are few things more frustrating to a Customer than completing a lengthy transaction just to find out some of the furniture they “rented” is unavailable.
-
-**Difficulty**: 2/5
-
-**Time**: 2.5 credits
-
-**MoSCoW**: Must Have
-
----
-
-### Search Furniture
-
-**Who**: Product Specialist (Employee)
-
-**What**:
-> I would like a way to search the furniture for specific styles, colors, and types as well as by ID. Customers generally only have a ball-park idea of what they want and need, and being able to narrow down our large inventory will help me assist them better.
-
-**Difficulty**: 1/5
-
-**Time**: 2 credits
-
-**MoSCoW**: Must Have
-
----
-
 ## Update Furniture Info
 
 **Who**: Inventory Manager (Admin)
@@ -192,6 +145,53 @@
 **Difficulty**: 1/5
 
 **Time**: 1 credit
+
+**MoSCoW**: Must Have
+
+---
+
+## Employee User Stories
+
+### Add/Remove Items from Cart
+
+**Who**: Employee
+
+**What**:
+> I would like to be able to add and remove products from a Customer’s cart. It’s not uncommon for a Customer to change their mind, so being able to remove a product from the cart is a must.
+
+**Difficulty**: 2/5
+
+**Time**: 2 credits
+
+**MoSCoW**: Must Have
+
+---
+
+### Up-to-Date Furniture Information
+
+**Who**: Product Specialist (Employee)
+
+**What**:
+> I would like the interface to display up-to-date information regarding our inventory. There are few things more frustrating to a Customer than completing a lengthy transaction just to find out some of the furniture they “rented” is unavailable.
+
+**Difficulty**: 2/5
+
+**Time**: 2.5 credits
+
+**MoSCoW**: Must Have
+
+---
+
+### Search Furniture
+
+**Who**: Product Specialist (Employee)
+
+**What**:
+> I would like a way to search the furniture for specific styles, colors, and types as well as by ID. Customers generally only have a ball-park idea of what they want and need, and being able to narrow down our large inventory will help me assist them better.
+
+**Difficulty**: 1/5
+
+**Time**: 2 credits
 
 **MoSCoW**: Must Have
 
