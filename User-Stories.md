@@ -150,6 +150,21 @@
 
 ---
 
+### Store Furniture Details & Allow Pick from Options
+
+**Who**: Inventory Manager (Admin)
+
+**What**:
+> The system needs to store details about our furniture (style, color, etc.). I also would like to be able to store a list of furniture types and styles that I can reuse when checking in a new piece of furniture.
+
+**Difficulty**: 1.5/5
+
+**Time** 1.5 credits
+
+**MoSCoW**: Must Have
+
+---
+
 ## Employee User Stories
 
 ### Add/Remove Items from Cart
@@ -207,21 +222,6 @@
 **Difficulty**: 1/5
 
 **Time**: 1 credit
-
-**MoSCoW**: Must Have
-
----
-
-### Store Furniture Details & Allow Pick from Options
-
-**Who**: Inventory Manager (Admin)
-
-**What**:
-> The system needs to store details about our furniture (style, color, etc.). I also would like to be able to store a list of furniture types and styles that I can reuse when checking in a new piece of furniture.
-
-**Difficulty**: 1.5/5
-
-**Time** 1.5 credits
 
 **MoSCoW**: Must Have
 
