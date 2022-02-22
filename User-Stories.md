@@ -197,7 +197,7 @@
 
 ---
 
-## Store Member Addresses & Phone Numbers
+### Store Member Addresses & Phone Numbers
 
 **Who**: Employee
 
@@ -212,7 +212,7 @@
 
 ---
 
-## Store Furniture Details & Allow Pick from Options
+### Store Furniture Details & Allow Pick from Options
 
 **Who**: Inventory Manager (Admin)
 
