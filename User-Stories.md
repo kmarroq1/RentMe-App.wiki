@@ -107,7 +107,7 @@
 
 ---
 
-## Up-to-Date Furniture Information
+### Up-to-Date Furniture Information
 
 **Who**: Product Specialist (Employee)
 
@@ -122,7 +122,7 @@
 
 ---
 
-## Search Furniture
+### Search Furniture
 
 **Who**: Product Specialist (Employee)
 
