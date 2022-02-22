@@ -90,7 +90,7 @@
 
 ---
 
-## Update Furniture Info
+### Update Furniture Info
 
 **Who**: Inventory Manager (Admin)
 
@@ -105,7 +105,7 @@
 
 ---
 
-## Employee Portal Admin Access
+### Employee Portal Admin Access
 
 **Who**: Training Manager (Admin)
 
@@ -120,7 +120,7 @@
 
 ---
 
-## Refund Customer on Early Return
+### Refund Customer on Early Return
 
 **Who**: General Manager (Admin)
 
@@ -135,7 +135,7 @@
 
 ---
 
-## Store Employee Addresses
+### Store Employee Addresses
 
 **Who**: Payroll Officer (Admin)
 
