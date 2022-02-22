@@ -75,7 +75,7 @@
 
 ---
 
-## Search & Edit Employee Info
+### Search & Edit Employee Info
 
 **Who**: Hiring Manager (Admin)
 
