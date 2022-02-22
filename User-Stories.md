@@ -139,7 +139,7 @@
 
 ## Update Furniture Info
 
-**Who**: Inventory Manager
+**Who**: Inventory Manager (Admin)
 
 **What**:
 > I need to be able to update information regarding our furniture. For example, after counting inventory, it may be necessary to update quantities due to previous counting errors.
@@ -154,7 +154,7 @@
 
 ## Employee Portal Admin Access
 
-**Who**: Training Manager
+**Who**: Training Manager (Admin)
 
 **What**:
 > I would like to have the option to view the regular Employee portal when I sign into my account. When training new Employees, being able to show them the screens they will be viewing will help in their learning experience.
@@ -169,7 +169,7 @@
 
 ## Refund Customer on Early Return
 
-**Who**: General Manager
+**Who**: General Manager (Admin)
 
 **What**:
 > In order to honor our Early-Return Refund Policy, I require that the system updates the amount due from the customer if they return items sooner than their return date (It also needs to appropriately charge late fees when furniture is overdue).
@@ -184,7 +184,7 @@
 
 ## Store Employee Addresses
 
-**Who**: Payroll Officer
+**Who**: Payroll Officer (Admin)
 
 **What**
 > The database must store the addresses of our employees so I can send them their paychecks.
@@ -199,7 +199,7 @@
 
 ## Store Member Addresses & Phone Numbers
 
-**Who**: Manager in charge of planning truck routes
+**Who**: Employee
 
 **What**:
 > The addresses of the Members who rent from us must be stored in the database so we can deliver the furniture to them. Also, in case there is an issue, I need a good phone number for that Member so I can contact them.
@@ -214,7 +214,7 @@
 
 ## Store Furniture Details & Allow Pick from Options
 
-**Who**: Inventory Manager
+**Who**: Inventory Manager (Admin)
 
 **What**:
 > The system needs to store details about our furniture (style, color, etc.). I also would like to be able to store a list of furniture types and styles that I can reuse when checking in a new piece of furniture.
