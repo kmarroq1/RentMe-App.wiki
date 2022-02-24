@@ -8,8 +8,7 @@
 ![RentMe - employee_GUI_wireframe (UI Containers)](https://user-images.githubusercontent.com/80364553/155588046-95ed8968-fdfc-48da-b5cf-fd792d2abb0b.png)
 
 ### Assisting a Member with Rent and/or Return
-***IMAGE TO BE UPLOADED***
+![RentMe - member_GUI_wireframe (UI Containers)](https://user-images.githubusercontent.com/80364553/155594837-35b5ff12-d0d4-4861-b495-15e1348b53f1.png)
 
 ## Admin Mock-up
 ![RentMe - admin_wireframe](https://user-images.githubusercontent.com/80364553/155588203-10dcfa6c-7553-44c2-bc8b-539c26eb8d55.png)
-
