@@ -1,1 +1,1 @@
-![RentMe - ERD](https://user-images.githubusercontent.com/80364553/153770274-8ef8818b-bf7e-4d61-9c10-a178bbe67c7e.png)
+![RentMe - ERD](https://user-images.githubusercontent.com/80364553/155588545-9ac33990-ed3c-409b-b970-76bde9e31c8c.png)
