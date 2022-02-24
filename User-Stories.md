@@ -1,29 +1,13 @@
 ## Admin User Stories
 
-### Encrypt Passwords
-
-**Who**: Chief Information Security Officer (Admin)
-
-**What**:
-> I require that all passwords be encrypted before being stored in the database.
-> Plain-text passwords are a liability to the business and our employees.
-
-**Difficulty**: 2.5/5
-
-**Time**: 2 credits
-
-**MoSCoW**: Must Have
-
----
-
 ### Disable Ex-Employee Accounts
 
 **Who**: Hiring Manager (Admin)
 
 **What**:
-> I need to be able to disable employee accounts of those who no longer work with us. Disgruntled ex-employees may sabotage our system if they are still able to login.
+> I need to be able to disable employee accounts of those who no longer work with us. Former employees should not have access to confidential company information. Their account should not be deleted.
 
-**Difficulty**: 2.5/5
+**Difficulty**: 3/5
 
 **Time**: 3 credits
 
@@ -36,9 +20,9 @@
 **Who**: Hiring Manager (Admin)
 
 **What**:
-> I would like to be able to filter out inactive employees when performing searches.
+> I would like to be able to filter out inactive employees when performing searches so that the resulting list is updated.
 
-**Difficulty**: 2.5/5
+**Difficulty**: 2/5
 
 **Time**: 2 credits
 
@@ -46,30 +30,15 @@
 
 ---
 
-### Run Reports
+### Create Popular Furniture Report
 **Who**: Admin
 
 **What**:
-> I need a way to run reports which display statistics regarding our products. Knowing what sells to whom aids me in knowing which products to promote and when. I want to create reports showing the most popular furniture items rented in a given time frame, so I can keep those items well-stocked and watch for outstanding rentals of those items to contact members for return plan.
+> I want report-creating feature that shows the most popular furniture items rented in a given time frame, so that our marketing strategies can be more curated and so we keep those items well-stocked.
 
-**Difficulty**: 2/5
+**Difficulty**: 5/5
 
-**Time** 2 credits
-
-**MoSCoW**: Must Have
-
----
-
-### Register All Customers as Members
-
-**Who**: General Manager (Admin)
-
-**What**:
-> All Customers must be registered in our system as Members before we can rent furniture to them. Up-to-date information about the customer (name, address, etc) will allow us to properly charge the customer for their rented furniture.
-
-**Difficulty**: 1.5/5
-
-**Time**: 2 credits
+**Time** 4 credits
 
 **MoSCoW**: Must Have
 
@@ -80,11 +49,11 @@
 **Who**: Hiring Manager (Admin)
 
 **What**:
-> I need to be able to search through all Employees, update, or deactivate them. If an Employee moves, gets married, or has another life-changing event, their profile may need to be updated.
+> I need to be able to search through all Employees and have the option to update them. If an Employee moves, gets married, or has another life-changing event, their profile may need to be updated.
 
-**Difficulty**: 1.5/5
+**Difficulty**: 2/5
 
-**Time**: 2.5 credits
+**Time**: 3 credits
 
 **MoSCoW**: Must Have
 
@@ -95,11 +64,11 @@
 **Who**: Inventory Manager (Admin)
 
 **What**:
-> I need to be able to update information regarding our furniture. For example, after counting inventory, it may be necessary to update quantities due to previous counting errors.
+> I need to be able to update information regarding our furniture so the quantity is always up to date and so that typos can be easily rectified.
 
 **Difficulty**: 1.5/5
 
-**Time**: 2.5 credits
+**Time**: 2 credits
 
 **MoSCoW**: Should Have
 
@@ -110,11 +79,11 @@
 **Who**: Training Manager (Admin)
 
 **What**:
-> I would like to have the option to view the regular Employee portal when I sign into my account. When training new Employees, being able to show them the screens they will be viewing will help in their learning experience.
+> I would like to have the option to view the regular Employee portal when I sign into my account. When training new Employees, being able to show them the screens they will be viewing will help with the onboarding process.
 
-**Difficulty**: 2/5
+**Difficulty**: 4/5
 
-**Time**: 2 credits
+**Time**: 5 credits
 
 **MoSCoW**: Could Have
 
@@ -135,31 +104,31 @@
 
 ---
 
-### Store Employee Addresses
+### Store Employee Information
 
 **Who**: Payroll Officer (Admin)
 
 **What**
-> The database must store the addresses of our employees so I can send them their paychecks.
+> The database must store the addresses of our employees so I can send them their paychecks and tax information, as well as properly insure them.
 
 **Difficulty**: 1/5
 
-**Time**: 1 credit
+**Time**: 3 credit
 
 **MoSCoW**: Must Have
 
 ---
 
-### Store Furniture Details & Allow Pick from Options
+### Store Furniture Details
 
 **Who**: Inventory Manager (Admin)
 
 **What**:
-> The system needs to store details about our furniture (style, color, etc.). I also would like to be able to store a list of furniture types and styles that I can reuse when checking in a new piece of furniture.
+> The system needs to store details about our furniture (style, color, etc.) so that we can keep track of what is rented out and returned.
 
-**Difficulty**: 1.5/5
+**Difficulty**: 1/5
 
-**Time** 1.5 credits
+**Time** 4 credits
 
 **MoSCoW**: Must Have
 
@@ -170,43 +139,13 @@
 **Who**: UI/UX Developer (Admin)
 
 **What**:
-> I want the rentals and returns to take place in the same modal or form display, while being separate transactions, so the layout is more user-friendly, employees can multi-task, and the layout is more efficient.
+> I want the rentals and returns to take place in the same modal or form display, while being separate transactions, so the layout is more user-friendly and employees can multi-task.
 
 **Difficulty**: 2/5
 
 **Time**: 2 credit
 
 **MoSCoW**: Must Have
-
----
-
-### Uniform Design and Layout of Application
-
-**Who**: Developer (Admin)
-
-**What**:
-> I want all similar modals, tabs and forms to use the same layout code (whenever possible) to reduce redundancy and increase uniformity and re-useability.
-
-**Difficulty**: 3/5
-
-**Time**: 3 credit
-
-**MoSCoW**: Must Have
-
----
-
-### Attention to Detail of Listed Objects
-
-**Who**: Developer (Admin)
-
-**What**:
-> I want any related items, such as the break down of an order's details (ie list of furniture) with respect to the aggregate detail of the order, to sort in a manner that keeps the related items together, so the employee can distinguish between the aggregate order itself (high-level) and the associated line items that comprise the aggregate.
-
-**Difficulty**: 3/5
-
-**Time**: 3 credit
-
-**MoSCoW**: Should Have
 
 ---
 
@@ -230,22 +169,7 @@
 **Who**: Admin
 
 **What**:
-> I need to have the ability to change any employee password, in case the employee becomes a security risk, or they forget their password resulting in a lock-out.
-
-**Difficulty**: 2/5
-
-**Time**: 2 credit
-
-**MoSCoW**: Must Have
-
----
-
-### Associate Rental/Return to Member
-
-**Who**: Admin
-
-**What**:
-> I need any rental or return transactions to associate to a member before they begin, so the transaction is correctly created, associate to the right member, and logged into the database with the required detail.
+> I need to have the ability to change any employee password, in case it becomes a security risk, or the employee forgets their password.
 
 **Difficulty**: 1/5
 
@@ -255,12 +179,12 @@
 
 ---
 
-### Search Furniture/Inventory
+### Search Furniture Inventory
 
 **Who**: Admin
 
 **What**:
-> I need the ability to perform searches on furniture or Inventory to make adjustments to information, check inventory, and run validation checks on data in/out.
+> I need the ability to perform searches on our furniture inventory to keep track of what we need to keep in stock.
 
 **Difficulty**: 1/5
 
@@ -272,6 +196,36 @@
 
 ## Employee User Stories
 
+### Sorted Order History
+
+**Who**: Employee
+
+**What**:
+> I want any related items, such as the break down of an order's details (i.e list of furniture) with respect to the detail of the order, to sort in a manner that keeps the related items together so that I can distinguish between the separate orders (high-level) and the associated line items that comprise the that order.
+
+**Difficulty**: 3/5
+
+**Time**: 3 credit
+
+**MoSCoW**: Should Have
+
+---
+
+### Register All Customers as Members
+
+**Who**: Employee
+
+**What**:
+> All Customers must be registered in our system as Members before we can rent furniture to them. Up-to-date information about the customer (name, address, etc) will allow us to properly charge the customer for their rented furniture and keep track of their order.
+
+**Difficulty**: 1.5/5
+
+**Time**: 3 credits
+
+**MoSCoW**: Must Have
+
+---
+
 ### Add/Remove Items from Cart
 
 **Who**: Employee
@@ -279,15 +233,15 @@
 **What**:
 > I would like to be able to add and remove products from a Customer’s cart. It’s not uncommon for a Customer to change their mind, so being able to remove a product from the cart is a must.
 
-**Difficulty**: 2/5
+**Difficulty**: 5/5
 
-**Time**: 2 credits
+**Time**: 4 credits
 
 **MoSCoW**: Must Have
 
 ---
 
-### Up-to-Date Furniture Information
+### Display Up-to-Date Furniture Information
 
 **Who**: Product Specialist (Employee)
 
@@ -309,37 +263,37 @@
 **What**:
 > I would like a way to search the furniture for specific styles, colors, and types as well as by ID. Customers generally only have a ball-park idea of what they want and need, and being able to narrow down our large inventory will help me assist them better.
 
-**Difficulty**: 1/5
+**Difficulty**: 3/5
 
-**Time**: 2 credits
+**Time**: 3 credits
 
 **MoSCoW**: Must Have
 
 ---
 
-### Add/Update/Edit Member Addresses & Phone Numbers
+### Add/Edit Member Information
 
 **Who**: Employee
 
 **What**:
 > The addresses of the Members who rent from us must be stored in the database so we can deliver the furniture to them. Also, in case there is an issue, I need a good phone number for that Member so I can contact them.
 
-**Difficulty**: 1/5
+**Difficulty**: 3/5
 
-**Time**: 1 credit
+**Time**: 2 credit
 
 **MoSCoW**: Must Have
 
 ---
 
-### Detailed Validation Messaging
+### Detailed Validation/Confirmation Messaging
 
 **Who**: Employee
 
 **What**:
-> I require the user input have detailed messages outlining the completion of an action or reflect an error message, so I know how to correct the issue, or I see validation that the action completed successfully.
+> I require the user input have detailed messages outlining the completion of an action or reflect an error message, so I know how to correct the issue, or I see confirmation that the action completed successfully.
 
-**Difficulty**: 2.5/5
+**Difficulty**: 1/5
 
 **Time**: 2 credit
 
@@ -352,7 +306,7 @@
 **Who**: Employee
 
 **What**:
-> I want to search for members by using First/Last Name, MemberID, Phone Number, or all three combined, and I would like the returned results to order by how closely the results match the search query. If the result is an exact match, like MemberID or Phone, those results will return first followed by name.
+> I want to search for members by using First/Last Name, MemberID, Phone Number, or all three combined, and I would like the returned results to order by how closely the results match the search query. If the result is an exact match, that result will be at the top of the list. 
 
 **Difficulty**: 1/5
 
@@ -377,7 +331,7 @@
 
 ---
 
-### Simpify Actions in List View
+### Adjust quantity in the Inventory List Row
 
 **Who**: Employee
 
@@ -407,7 +361,7 @@
 
 ---
 
-### Color-blind Useability
+### Color-blind Usability
 
 **Who**: Employee
 
@@ -422,12 +376,12 @@
 
 ---
 
-### Search Previous Ordered Furniture for Member
+### Search Previously Ordered Furniture for Member
 
 **Who**: Employee
 
 **What**:
-> I want the inventory search to cater to the member using their previous order history, and return results that list recommended or previously rented furniture with the added ability to sort by category, style or FurnitureID
+> I want the inventory search to cater to the member using their previous orders, and return results that list recommended or previously rented furniture with the added ability to sort by category, style or FurnitureID
 
 **Difficulty**: 2/5
 
@@ -472,26 +426,11 @@
 **Who**: Employee
 
 **What**:
-> I need the cart to have the ability to add/remove items, update the quantities involved, set the due date for rentals, display and balance owed or fees due for returns, and complete the relevant transation in the cart itself.
+> I need the cart to have the ability to remove items, update the quantities, set the due date for rentals, display balance, and complete the transaction.
 
-**Difficulty**: 2.5/5
+**Difficulty**: 3/5
 
-**Time**: 3 credit
-
-**MoSCoW**: Must Have
-
----
-
-### Generate Transaction Receipts
-
-**Who**: Employee
-
-**What**:
-> I need the completed transaction to generate a receipt of the rental or return with the necessary detail (id, name, quantity, daily rate, due date, and total cost of the rental transaction), so I can provide that as documentation to the member.
-
-**Difficulty**: 1/5
-
-**Time**: 1 credit
+**Time**: 4 credit
 
 **MoSCoW**: Must Have
 
@@ -502,9 +441,9 @@
 **Who**: Employee
 
 **What**:
-> I need the ability to search all transactions and return the detail of the transaction (date of transaction, furniture rented, cost of each item, etc.), so I can answer any questions from employees or members
+> I need the ability to search all transactions and return the detail of the transaction (date of transaction, furniture rented, cost of each item, etc.), so I can answer any questions the members may have.
 
-**Difficulty**: 2/5
+**Difficulty**: 3/5
 
 **Time**: 2 credit
 
@@ -514,6 +453,22 @@
 
 ## Member User Stories
 
+### Encrypt Passwords
+
+**Who**: Member
+
+**What**:
+> I require that all passwords be encrypted before being stored in the database.
+> Plain-text passwords are a liability to the customers and the business.
+
+**Difficulty**: 2.5/5
+
+**Time**: 2 credits
+
+**MoSCoW**: Must Have
+
+---
+
 ### Rent Furniture for Future Event (Layaway)
 
 **Who**: Member
@@ -521,7 +476,7 @@
 **What**:
 > I want to schedule a future rental, so I can guarantee I will have the furniture needed at the expected time.
 
-**Difficulty**: 4/5
+**Difficulty**: 5/5
 
 **Time**: 4 credits
 
@@ -534,7 +489,7 @@
 **Who**: Member
 
 **What**:
-> I want the returned items in my order history to be grayed out, so that I have an additional visual queue of what items I have yet to return and need to action.
+> I want the returned items in my order history to be grayed out, so that I have an additional visual queue of what items I have yet to return.
 
 **Difficulty**: 1/5
 
@@ -551,9 +506,9 @@
 **What**:
 > I want to have the ability to re-order a previous furniture item or extend the rental of a current rental item.
 
-**Difficulty**: 1/5
+**Difficulty**: 4/5
 
-**Time**: 1 credits
+**Time**: 3 credits
 
 **MoSCoW**: Should Have
 
@@ -564,7 +519,7 @@
 **Who**: Member
 
 **What**:
-> I want to have the ability to rent multiple furniture items and return those items together or separately, so I have flexibility.
+> I want to have the ability to rent multiple furniture items and return those items together or separately, so that the checkout process is faster.
 
 **Difficulty**: 2/5
 
@@ -579,26 +534,11 @@
 **Who**: Member
 
 **What**:
-> I need to receive a refund of the remaining balance of my rental, if I return the item early, or I need to know how much to pay if I return an item late.
+> I need to receive a refund of the remaining balance of my rental if I return the item early, or I need to know how much to pay if I return an item late.
 
 **Difficulty**: 2/5
 
 **Time**: 2 credits
-
-**MoSCoW**: Must Have
-
----
-
-### Update My Information
-
-**Who**: Member
-
-**What**:
-> I need to update my information to what is current (ie address, phone number, email address), so I can continue to be a valued customer with the ability to rent.
-
-**Difficulty**: 1/5
-
-**Time**: 1 credits
 
 **MoSCoW**: Must Have
 
@@ -609,7 +549,7 @@
 **Who**: Member
 
 **What**:
-> I need to receive a detailed receipt of my transaction, either rental or return, that reflects the date, my non-PII identifying MemberID, list of furniture items, amount paid, due date and other details necessary to document the transaction for my records.
+> I need to receive a detailed receipt of my transaction, either rental or return, that reflects the current date, my non-PII identifying MemberID, list of furniture items, amount paid, due date and other details necessary to document the transaction for my records.
 
 **Difficulty**: 1/5
 
