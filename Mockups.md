@@ -2,10 +2,10 @@
 [Link to Live Mock-up LucidChart](https://lucid.app/lucidchart/9909ae84-1def-4061-b6ed-aa4a171eed20/edit?invitationId=inv_e1ab45a0-c1d1-4b39-9d9c-5319b6c3aa2b)
 
 ## Mock-up PDFs
-[LoginGUI PDF](https://github.com/kmarroq1/RentMe-App/files/8147269/LoginGUI.pdf)<br>
-[MemberGUI PDF](https://github.com/kmarroq1/RentMe-App/files/8147271/MemberGUI.pdf)<br>
-[EmployeeGUI PDF](https://github.com/kmarroq1/RentMe-App/files/8147270/EmployeeGUI.pdf)<br>
-[AdminGUI PDF](https://github.com/kmarroq1/RentMe-App/files/8147272/AdminGUI.pdf)
+[RentMe Login GUI PDF](https://github.com/kmarroq1/RentMe-App/files/8147269/LoginGUI.pdf)<br>
+[RentMe Member GUI PDF](https://github.com/kmarroq1/RentMe-App/files/8147271/MemberGUI.pdf)<br>
+[RentMe Employee GUI PDF](https://github.com/kmarroq1/RentMe-App/files/8147270/EmployeeGUI.pdf)<br>
+[RentMe Admin GUI PDF](https://github.com/kmarroq1/RentMe-App/files/8147272/AdminGUI.pdf)
 
 ## Login Mock-up
 ![RentMe - login_wireframe](https://user-images.githubusercontent.com/85464042/155855431-8300b750-7938-4a55-8855-76356f371ecf.png)
