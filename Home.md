@@ -1,7 +1,7 @@
 # Welcome to the RentMe-App wiki!
 # Group Name: cs6232 g5
 
-## This application [app description here].
+## This application models a furniture rental service.
 
 ### Developers:
 ### Kimberly Weible - kw00183@my.westga.edu
