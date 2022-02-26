@@ -8,8 +8,7 @@
 [AdminGUI PDF](https://github.com/kmarroq1/RentMe-App/files/8147272/AdminGUI.pdf)
 
 ## Login Mock-up
-![RentMe - login_wireframe](https://user-images.githubusercontent.com/80364553/155587974-b5cb5528-76a3-4ec1-91c8-4ab2e4562621.png)
-![LoginGUI](https://user-images.githubusercontent.com/85464042/155855431-8300b750-7938-4a55-8855-76356f371ecf.png)
+![RentMe - login_wireframe](https://user-images.githubusercontent.com/85464042/155855431-8300b750-7938-4a55-8855-76356f371ecf.png)
 
 ## Employee Mock-up
 ### Finding a Member
